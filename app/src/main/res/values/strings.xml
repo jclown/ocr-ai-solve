@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">解题助手</string>
+    <string name="config_api">配置API</string>
+    <string name="take_photo">拍照</string>
+    <string name="extract_text">提取文字</string>
+    <string name="send_to_ai">发送给AI</string>
+    <string name="result">结果</string>
+    <string name="extracted_text">提取的文字</string>
+    <string name="no_text_extracted">未提取到文字</string>
+    <string name="api_base_url">API Base URL</string>
+    <string name="api_key">API Key</string>
+    <string name="model_name">模型名称</string>
+    <string name="save">保存</string>
+    <string name="config_saved">配置已保存</string>
+    <string name="config_required">请填写完整的配置信息</string>
+    <string name="camera_permission_required">需要相机权限</string>
+    <string name="processing">处理中...</string>
+    <string name="sending_to_ai">正在请求AI...</string>
+    <string name="error_occurred">发生错误</string>
+    <string name="network_error">网络错误，请检查网络连接</string>
+    <string name="api_error">API请求失败</string>
+</resources>
